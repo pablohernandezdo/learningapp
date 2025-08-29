@@ -1,0 +1,7 @@
+C:\Users\pdher\workspace\az204\bin\Publish\learningapp.exe
+C:\Users\pdher\workspace\az204\bin\Publish\appsettings.Development.json
+C:\Users\pdher\workspace\az204\bin\Publish\appsettings.json
+C:\Users\pdher\workspace\az204\bin\Publish\learningapp.dll
+C:\Users\pdher\workspace\az204\bin\Publish\learningapp.deps.json
+C:\Users\pdher\workspace\az204\bin\Publish\learningapp.runtimeconfig.json
+C:\Users\pdher\workspace\az204\bin\Publish\learningapp.pdb
